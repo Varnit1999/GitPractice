@@ -4,8 +4,8 @@ public class Sample3 {
 
 // Adding a few comments over here
 
-// Adding a few more lines of comments
+// Adding a few more lines of comments but will stop
 
-// More comments here
+// Putting some extra comments for git diff
 
 }
